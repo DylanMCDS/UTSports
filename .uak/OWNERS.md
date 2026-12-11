@@ -5,17 +5,25 @@ An owner is not a prerequisite for everyone: consumers work on published contrac
 
 | Pattern | Owner task |
 |---|---|
-| pyproject.toml | HACK-001 |
-| uv.lock | HACK-001 |
-| package.json | HACK-001 |
-| package-lock.json | HACK-001 |
-| web/package.json | HACK-001 |
-| web/package-lock.json | HACK-001 |
-| app/main.py | HACK-001 |
-| web/src/App.tsx | HACK-001 |
-| app/schemas/ | HACK-002 |
-| web/DESIGN.md | HACK-002 |
-| .github/workflows/ | HACK-001 |
-| .uak/PROJECT.md | HACK-001 |
-
-Delete rows for technologies you don't use. `/uak-plan` creates HACK-001 (setup) and HACK-002 (contract).
+| pyproject.toml | US-001 |
+| uv.lock | US-001 |
+| web/package.json | US-001 |
+| web/package-lock.json | US-001 |
+| app/main.py | US-001 |
+| app/config.py | US-001 |
+| Dockerfile | US-001 |
+| render.yaml | US-001 |
+| .env.example | US-001 |
+| .github/workflows/ | US-001 |
+| .uak/PROJECT.md | US-001 |
+| app/schemas/ | US-002 |
+| app/fixtures/ | US-002 |
+| app/stages/contract.py | US-002 |
+| app/services/store.py | US-002 |
+| web/src/lib/types.ts | US-003 |
+| web/src/lib/endpoints.ts | US-003 |
+| web/src/lib/mocks/ | US-003 |
+| web/DESIGN.md | US-004 |
+| web/src/index.css | US-004 |
+| web/src/App.tsx | US-004 |
+| web/src/lib/ui/ | US-004 |
